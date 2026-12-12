@@ -1,0 +1,15 @@
+{
+  "name": "aksava",
+  "description": "Aksava Group plugins for Claude.",
+  "owner": {
+    "name": "Aksava Group",
+    "url": "https://sign.aksavagroup.com"
+  },
+  "plugins": [
+    {
+      "name": "aksava-sign",
+      "source": "./plugins/aksava-sign",
+      "description": "Send PDFs for e-signature with Aksava Sign from Claude, with OAuth sign-in."
+    }
+  ]
+}

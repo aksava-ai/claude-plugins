@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aksava-sign": {
+      "type": "http",
+      "url": "https://sign.aksavagroup.com/mcp"
+    }
+  }
+}

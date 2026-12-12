@@ -1,0 +1,21 @@
+{
+  "name": "aksava-sign",
+  "displayName": "Aksava Sign",
+  "version": "1.2.0",
+  "description": "Send PDFs for e-signature with Aksava Sign from Claude: prepare drafts, add signers and fields, send, remind, and download the signed PDF. You sign in with OAuth; there is no API key.",
+  "author": {
+    "name": "Aksava Group",
+    "url": "https://sign.aksavagroup.com"
+  },
+  "homepage": "https://sign.aksavagroup.com/developers#mcp",
+  "privacyPolicyUrl": "https://sign.aksavagroup.com/legal/privacy",
+  "repository": "https://github.com/aksava-ai/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "e-signature",
+    "esign",
+    "documents",
+    "signing",
+    "pdf"
+  ]
+}
