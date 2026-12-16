@@ -16,7 +16,7 @@ This plugin connects Claude to Aksava Sign. It holds the address of the Aksava S
 ## Before you start
 
 - You need an Aksava Sign account. During early access, sign-up is by invitation: ask for access at <https://sign.aksavagroup.com/request-access>.
-- The free plan includes 5 sends each month.
+- The free plan includes 100 sends each month.
 
 ## Install
 
