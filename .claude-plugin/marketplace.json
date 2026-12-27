@@ -3,13 +3,18 @@
   "description": "Aksava Group plugins for Claude.",
   "owner": {
     "name": "Aksava Group",
-    "url": "https://sign.aksavagroup.com"
+    "url": "https://www.aksavagroup.com"
   },
   "plugins": [
     {
       "name": "aksava-sign",
       "source": "./plugins/aksava-sign",
       "description": "Send PDFs for e-signature with Aksava Sign from Claude, with OAuth sign-in."
+    },
+    {
+      "name": "aksava-ats",
+      "source": "./plugins/aksava-ats",
+      "description": "Work in Aksava ATS, the recruiting system from Aksava Group, from Claude, with OAuth sign-in."
     }
   ]
 }

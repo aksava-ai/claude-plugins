@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aksava-ats": {
+      "type": "http",
+      "url": "https://ats.aksavagroup.com/api/mcp"
+    }
+  }
+}

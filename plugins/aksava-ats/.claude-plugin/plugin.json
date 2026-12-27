@@ -1,0 +1,20 @@
+{
+  "name": "aksava-ats",
+  "displayName": "Aksava ATS",
+  "version": "1.1.0",
+  "description": "Work in Aksava ATS, the recruiting system from Aksava Group, from Claude: find candidates, jobs and clients, log notes and move applications. For firms that already use Aksava ATS. You sign in with OAuth; there is no API key.",
+  "author": {
+    "name": "Aksava Group",
+    "url": "https://www.aksavagroup.com"
+  },
+  "homepage": "https://www.aksavagroup.com/ats",
+  "repository": "https://github.com/aksava-ai/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "recruiting",
+    "ats",
+    "applicant-tracking",
+    "candidates",
+    "staffing"
+  ]
+}
