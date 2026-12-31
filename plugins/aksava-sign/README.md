@@ -54,6 +54,17 @@ This plugin connects Claude to Aksava Sign. It holds the address of the Aksava S
 
 The operators of Aksava Sign also see admin tools for their own work. Other accounts never see them.
 
+## Troubleshooting
+
+- **You can't sign in.** Aksava Sign is invite-only for now. Ask for access at <https://sign.aksavagroup.com/request-access>, then sign in with the same email address.
+- **Claude can look but not change or send anything.** The connection was made as read only. Disconnect it in Aksava Sign (**Settings**, **Connected apps**), connect again and choose **Allow** without **Read only**.
+- **Claude asks you to connect again.** A connection ends when you disconnect it, or when it is not used for about 30 days. Connect again.
+- **An upload is refused.** A PDF can be at most 10 MB and 100 pages. An upload address works once, for 15 minutes; a download address works once, for 5 minutes. Ask Claude for a new one.
+- **There is no signed PDF yet.** The signed copy exists only after everyone has signed. Until then, only the original can be downloaded.
+- **A send or a reminder is refused.** The free plan has 100 sends each month, up to 20 a day. A reminder can go out once an hour for each document.
+- **A field is in the wrong place.** Open the draft in Aksava Sign and move it there before you send.
+- **Something else.** Use the Help page at <https://sign.aksavagroup.com/help>, or write to support@aksavagroup.com.
+
 ## Privacy and support
 
 - Privacy notice: <https://sign.aksavagroup.com/legal/privacy>

@@ -1,7 +1,7 @@
 {
   "name": "aksava-sign",
   "displayName": "Aksava Sign",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Send PDFs for e-signature with Aksava Sign from Claude: prepare drafts, add signers and fields, send, remind, and download the signed PDF. You sign in with OAuth; there is no API key.",
   "author": {
     "name": "Aksava Group",
